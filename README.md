@@ -12,8 +12,8 @@
 
 ```bash
 
-    - git clone
-    - cd <>
+    - git clone https://github.com/asuncionjavier-max/Bash-Express.git
+    - cd Bash-Express
     - npm install
     - npm start
 ```
